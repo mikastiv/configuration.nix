@@ -15,12 +15,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    helix = {
-      # url = "github:helix-editor/helix";
-      url = "github:mikastiv/helix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     mitos = {
       url = "github:mitos-editor/mitos";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
@@ -48,7 +42,6 @@
       nixpkgs-unstable,
       home-manager,
       nur,
-      helix,
       mitos,
       zig-completions,
       ziginit,
@@ -105,7 +98,6 @@
             home-manager.extraSpecialArgs = {
               inherit username;
               inherit unstablePkgs;
-              inherit helix;
               inherit mitos;
               inherit zig-completions;
               inherit ziginit;

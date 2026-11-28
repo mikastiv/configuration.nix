@@ -42,27 +42,6 @@
         "url": "https://codeberg.org/mikastiv/flux-pro-display"
       }
     },
-    "helix": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "rust-overlay": "rust-overlay"
-      },
-      "locked": {
-        "lastModified": 1793047984,
-        "narHash": "sha256-TgtHKQFeZ6wS4w3/AgA2mpN3gwaR67XWxMR4sZcIlBY=",
-        "owner": "mikastiv",
-        "repo": "helix",
-        "rev": "25621e52b3d21065f92a5fae571310048ede8ce3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "mikastiv",
-        "repo": "helix",
-        "type": "github"
-      }
-    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -160,7 +139,6 @@
     "root": {
       "inputs": {
         "flux-pro-display": "flux-pro-display",
-        "helix": "helix",
         "home-manager": "home-manager",
         "mitos": "mitos",
         "nixpkgs": "nixpkgs",
@@ -168,27 +146,6 @@
         "nur": "nur",
         "zig-completions": "zig-completions",
         "ziginit": "ziginit"
-      }
-    },
-    "rust-overlay": {
-      "inputs": {
-        "nixpkgs": [
-          "helix",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1775358767,
-        "narHash": "sha256-f2eC+WIfhjevCPQILuV08i/kmKZzYZpUvkom/33VxCA=",
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "rev": "20fd44bc663daa53a2575e01293e24e681d62244",
-        "type": "github"
-      },
-      "original": {
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "type": "github"
       }
     },
     "zig-completions": {
@@ -236,11 +193,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794790986,
-        "narHash": "sha256-q2prN8cewZAVIAMH5gkcYtdZtJ9iEf/d/Fld/3NzN6w=",
+        "lastModified": 1795719652,
+        "narHash": "sha256-J1IGvBdcaluVAyUgG433TA+sTsBbNhpkZUyL/q7fW64=",
         "owner": "silversquirl",
         "repo": "zig-flake",
-        "rev": "9ec3016ae5a9387d5d16e3297be1ea49bc6725cc",
+        "rev": "4e6413831f224446eb79aa8710998ca1d09a0034",
         "type": "github"
       },
       "original": {
@@ -257,11 +214,11 @@
         "zig-flake": "zig-flake_2"
       },
       "locked": {
-        "lastModified": 1794798228,
-        "narHash": "sha256-jBgIkmF0UJXVBFfBFQdpnORwF3mPW3nS4OFLvz3Ogxs=",
+        "lastModified": 1795750562,
+        "narHash": "sha256-WpO/nOC4mUsMBf6eMq7oqhOoqjEoM8z0fmMirYRIA0Q=",
         "ref": "refs/heads/main",
-        "rev": "e65b07bc2374318ec3c9f0b6672435eacbab179b",
-        "revCount": 21,
+        "rev": "9aa0b2bae8c065c7aa0af6542bcfc7fa4d03385d",
+        "revCount": 23,
         "type": "git",
         "url": "https://codeberg.org/mikastiv/ziginit"
       },

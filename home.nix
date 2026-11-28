@@ -3,7 +3,6 @@
   config,
   unstablePkgs,
   username,
-  helix,
   mitos,
   zig-completions,
   ziginit,
@@ -16,7 +15,6 @@
 
   home.packages = with pkgs; [
     unstablePkgs.codex
-    unstablePkgs.ftb-app
     unstablePkgs.godot
     unstablePkgs.kicad
     unstablePkgs.osu-lazer-bin
@@ -74,6 +72,7 @@
   home.sessionPath = [ ];
   home.sessionVariables = {
     NIXOS_OZONE_WL = "1";
+    EDITOR = "ms";
   };
 
   xdg = {
@@ -133,12 +132,6 @@
       enable = true;
       installBatSyntax = true;
       enableZshIntegration = true;
-    };
-
-    helix = {
-      enable = true;
-      defaultEditor = true;
-      package = helix.packages.${pkgs.stdenv.hostPlatform.system}.default;
     };
 
     yazi = {
