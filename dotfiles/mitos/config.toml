@@ -11,9 +11,7 @@ indent-heuristic = "simple"
 enable = false
 
 [editor.auto-pairs]
-'(' = ')'
-'{' = '}'
-'[' = ']'
+enable = false
 
 # [editor.breadcrumb]
 # enable = true

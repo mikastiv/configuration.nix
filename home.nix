@@ -43,7 +43,7 @@
     usbutils
     vlc
     wl-clipboard
-    yt-dlp
+    # yt-dlp
     _7zz
 
     mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -53,8 +53,8 @@
   home.file = {
     ".config/ncdu/config".source = dotfiles/ncdu/config;
     ".config/lazygit/config.yml".source = dotfiles/lazygit/config.yml;
-    ".config/helix/config.toml".source = dotfiles/helix/config.toml;
-    ".config/helix/themes/ocean-space.toml".source = dotfiles/helix/themes/ocean-space.toml;
+    # ".config/helix/config.toml".source = dotfiles/helix/config.toml;
+    # ".config/helix/themes/ocean-space.toml".source = dotfiles/helix/themes/ocean-space.toml;
     ".config/mitos/config.toml".source = dotfiles/mitos/config.toml;
     ".config/mitos/themes/ocean-space.toml".source = dotfiles/mitos/themes/ocean-space.toml;
     ".config/yazi/yazi.toml".source = dotfiles/yazi/yazi.toml;
