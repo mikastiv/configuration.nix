@@ -27,7 +27,7 @@
 
     ziginit = {
       url = "git+https://codeberg.org/mikastiv/ziginit";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
     flux-pro-display = {

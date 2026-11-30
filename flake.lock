@@ -122,11 +122,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795745122,
-        "narHash": "sha256-Gja9/QSid9d+cZFxkfouWo1V75Sm04sSFXQ9ZpwERXs=",
+        "lastModified": 1795963614,
+        "narHash": "sha256-n1a5xx+EsopmJXtW7iCKm/ZdWxndx4FJT8ZFpGbvkXo=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "2ced669bc364aaadc953d5891c0d3edb6f521a00",
+        "rev": "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9",
         "type": "github"
       },
       "original": {
@@ -168,11 +168,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1795440876,
-        "narHash": "sha256-GW51Kwk3zVCD7/XRciUxdV0DIG+1RueWLbfdng2Y5Ss=",
+        "lastModified": 1795959198,
+        "narHash": "sha256-HunDlGCH5bjca3BHwRWYAEysLtHazGhqteeKXWH04Pk=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "332be32d7d0c4a8958a51915e145e99171b16107",
+        "rev": "d9479961b0aad699cf4ab2f6b5b4d8751dabeaea",
         "type": "github"
       },
       "original": {
@@ -190,11 +190,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795909953,
-        "narHash": "sha256-aGoXCGMU84J1DiQrIYpH3fC8YJ4cj5ql20f6wqd0o58=",
+        "lastModified": 1795999968,
+        "narHash": "sha256-n3mGQ6up3p+LdN8C/khLJvNJLTPoSWnLCIkKYTE4Rc4=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "47b26e215a5846e308408dad31c8be77ddfbc6eb",
+        "rev": "69c10fdadd84000e5bc98e790fa0f31dca42e7fc",
         "type": "github"
       },
       "original": {
@@ -260,11 +260,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795919130,
-        "narHash": "sha256-k4T6GMuEGL219tzJWL8FpZXTVgyVaar3dMR0Ht6d9gE=",
+        "lastModified": 1795999384,
+        "narHash": "sha256-/J840DlixWqHMvgt85FPV9IvWo9P3wbRcCm3z0HB9pw=",
         "owner": "mikastiv",
         "repo": "zig-flake",
-        "rev": "2d0d5a0df9e42b18d9f67246d0ab1c3f2116d0e1",
+        "rev": "d8da4a0e9d3dbe58ffde8ceef6aa52bc248901a3",
         "type": "github"
       },
       "original": {
@@ -277,16 +277,16 @@
       "inputs": {
         "flake-parts": "flake-parts_3",
         "nixpkgs": [
-          "nixpkgs"
+          "nixpkgs-unstable"
         ],
         "zig-flake": "zig-flake_2"
       },
       "locked": {
-        "lastModified": 1795983146,
-        "narHash": "sha256-2+PCwSNq7Pd/Ha1LkPPylgd9r3R6Z5ddVRi0frGCpu8=",
+        "lastModified": 1796000262,
+        "narHash": "sha256-dM3fnIfiM3OpFCdoQgEAx+9D/3YxEIo2layRwqr0mbM=",
         "ref": "refs/heads/main",
-        "rev": "b74223a050e80420e30c13f586399bfb2a7e3d1d",
-        "revCount": 28,
+        "rev": "bf8818b0d3becd073c590d0ddf1524c7bb6344b6",
+        "revCount": 29,
         "type": "git",
         "url": "https://codeberg.org/mikastiv/ziginit"
       },
