@@ -1,7 +1,7 @@
 theme = "ocean-space"
 
 [editor]
-bufferline = "multiple"
+bufferline = "always"
 default-line-ending = "lf"
 icons = true
 trim-trailing-whitespace = true
