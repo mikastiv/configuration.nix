@@ -282,11 +282,11 @@
         "zig-flake": "zig-flake_2"
       },
       "locked": {
-        "lastModified": 1796000262,
-        "narHash": "sha256-dM3fnIfiM3OpFCdoQgEAx+9D/3YxEIo2layRwqr0mbM=",
+        "lastModified": 1796255157,
+        "narHash": "sha256-mQLEtkTf5MVoqYk7krGb0pzZLZ7PYsYWuLCpE5HTzGQ=",
         "ref": "refs/heads/main",
-        "rev": "bf8818b0d3becd073c590d0ddf1524c7bb6344b6",
-        "revCount": 29,
+        "rev": "8ec4a7e5ebfd1f362a425c1ae78a06db875882b6",
+        "revCount": 31,
         "type": "git",
         "url": "https://codeberg.org/mikastiv/ziginit"
       },
