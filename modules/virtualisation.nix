@@ -12,6 +12,6 @@
       qemu.vhostUserPackages = [ pkgs.virtiofsd ];
     };
 
-    vmware.host.enable = true;
+    # vmware.host.enable = true;
   };
 }
