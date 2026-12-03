@@ -1,0 +1,10 @@
+[[language]]
+name = "bento"
+scope = "source.bento"
+file-types = ["bento"]
+comment-token = "//"
+indent = { tab-width = 4, unit = "\t" }
+language-servers = ["bto-lsp"]
+
+[language-server.bto-lsp]
+command = "bto-lsp"

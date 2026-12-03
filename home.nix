@@ -18,8 +18,10 @@
     ".config/lazygit/config.yml".source = dotfiles/lazygit/config.yml;
     # ".config/helix/config.toml".source = dotfiles/helix/config.toml;
     # ".config/helix/themes/ocean-space.toml".source = dotfiles/helix/themes/ocean-space.toml;
-    ".config/mitos/config.toml".source = dotfiles/mitos/config.toml;
-    ".config/mitos/themes/ocean-space.toml".source = dotfiles/mitos/themes/ocean-space.toml;
+    ".config/mitos" = {
+      source = dotfiles/mitos;
+      recursive = true;
+    };
     ".config/yazi/yazi.toml".source = dotfiles/yazi/yazi.toml;
     ".config/ghostty/config".source = dotfiles/ghostty/config;
     ".config/starship.toml".source = dotfiles/starship/starship.toml;
