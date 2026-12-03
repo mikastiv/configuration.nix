@@ -13,43 +13,6 @@
   home.username = "${username}";
   home.homeDirectory = "/home/${username}";
 
-  home.packages = with pkgs; [
-    unstablePkgs.codex
-    unstablePkgs.godot
-    unstablePkgs.kicad
-    unstablePkgs.osu-lazer-bin
-    renderdoc
-    amdgpu_top
-    dolphin-emu
-    file
-    ghidra
-    heroic
-    krita
-    man-pages
-    man-pages-posix
-    mupen64plus
-    musescore-evolution
-    nil
-    nixfmt
-    ncdu
-    poppler
-    poop
-    psmisc
-    qmk
-    slides
-    tinyxxd
-    tokei
-    transcribe
-    usbutils
-    vlc
-    wl-clipboard
-    # yt-dlp
-    _7zz
-
-    mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
-    ziginit.packages.${pkgs.stdenv.hostPlatform.system}.default
-  ];
-
   home.file = {
     ".config/ncdu/config".source = dotfiles/ncdu/config;
     ".config/lazygit/config.yml".source = dotfiles/lazygit/config.yml;
@@ -99,17 +62,51 @@
     };
   };
 
-  programs = {
-    bat.enable = true;
-    btop.enable = true;
-    discord.enable = true;
-    fastfetch.enable = true;
-    fd.enable = true;
-    jq.enable = true;
-    lazygit.enable = true;
-    man.enable = true;
-    ripgrep.enable = true;
+  home.packages = with pkgs; [
+    unstablePkgs.codex
+    unstablePkgs.godot
+    unstablePkgs.kicad
+    unstablePkgs.osu-lazer-bin
+    amdgpu_top
+    bat
+    btop
+    discord
+    dolphin-emu
+    fastfetch
+    fd
+    file
+    ghidra
+    heroic
+    jq
+    krita
+    lazygit
+    man
+    man-pages
+    man-pages-posix
+    mupen64plus
+    musescore-evolution
+    nil
+    nixfmt
+    ncdu
+    poppler
+    poop
+    psmisc
+    qmk
+    renderdoc
+    ripgrep
+    tinyxxd
+    tokei
+    transcribe
+    usbutils
+    vlc
+    wl-clipboard
+    _7zz
 
+    mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
+    ziginit.packages.${pkgs.stdenv.hostPlatform.system}.default
+  ];
+
+  programs = {
     starship = {
       enable = true;
       enableZshIntegration = true;
@@ -130,7 +127,6 @@
 
     ghostty = {
       enable = true;
-      installBatSyntax = true;
       enableZshIntegration = true;
     };
 
