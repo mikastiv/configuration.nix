@@ -117,7 +117,7 @@
     direnv = {
       enable = true;
       enableZshIntegration = true;
-      # enableGitIntegration = true;
+      enableGitIntegration = true;
       nix-direnv.enable = true;
     };
 
