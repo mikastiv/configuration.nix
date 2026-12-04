@@ -1,0 +1,982 @@
+{
+    "controllers": [
+        {
+            "active_mode": 2,
+            "colors": [
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255
+            ],
+            "description": "ENE SMBus Device",
+            "display_name": "",
+            "flags": 2,
+            "leds": [
+                {
+                    "name": "DRAM LED 1"
+                },
+                {
+                    "name": "DRAM LED 2"
+                },
+                {
+                    "name": "DRAM LED 3"
+                },
+                {
+                    "name": "DRAM LED 4"
+                },
+                {
+                    "name": "DRAM LED 5"
+                },
+                {
+                    "name": "DRAM LED 6"
+                },
+                {
+                    "name": "DRAM LED 7"
+                },
+                {
+                    "name": "DRAM LED 8"
+                }
+            ],
+            "location": "I2C: SMBus PIIX4 adapter port 0 at 0b00 (/dev/i2c-1), address 0x71",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 0,
+                    "name": "Off",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Static",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 161,
+                    "name": "Breathing",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 33,
+                    "name": "Flashing",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 1,
+                    "name": "Spectrum Cycle",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 3,
+                    "name": "Rainbow",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 163,
+                    "name": "Chase Fade",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 163,
+                    "name": "Chase",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 1,
+                    "name": "Random Flicker",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                }
+            ],
+            "name": "ENE DRAM",
+            "serial": "",
+            "type": 1,
+            "vendor": "ENE",
+            "version": "AUDA0-E6K5-0101",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 4096,
+                    "leds_count": 8,
+                    "leds_max": 8,
+                    "leds_min": 8,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "DRAM",
+                    "type": 1
+                }
+            ]
+        },
+        {
+            "active_mode": 2,
+            "colors": [
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255
+            ],
+            "description": "ENE SMBus Device",
+            "display_name": "",
+            "flags": 2,
+            "leds": [
+                {
+                    "name": "DRAM LED 1"
+                },
+                {
+                    "name": "DRAM LED 2"
+                },
+                {
+                    "name": "DRAM LED 3"
+                },
+                {
+                    "name": "DRAM LED 4"
+                },
+                {
+                    "name": "DRAM LED 5"
+                },
+                {
+                    "name": "DRAM LED 6"
+                },
+                {
+                    "name": "DRAM LED 7"
+                },
+                {
+                    "name": "DRAM LED 8"
+                }
+            ],
+            "location": "I2C: SMBus PIIX4 adapter port 0 at 0b00 (/dev/i2c-1), address 0x73",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 0,
+                    "name": "Off",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Static",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 161,
+                    "name": "Breathing",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 33,
+                    "name": "Flashing",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 1,
+                    "name": "Spectrum Cycle",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 3,
+                    "name": "Rainbow",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 163,
+                    "name": "Chase Fade",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 163,
+                    "name": "Chase",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 1,
+                    "name": "Random Flicker",
+                    "speed": 2,
+                    "speed_max": 0,
+                    "speed_min": 4
+                }
+            ],
+            "name": "ENE DRAM",
+            "serial": "",
+            "type": 1,
+            "vendor": "ENE",
+            "version": "AUDA0-E6K5-0101",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 4096,
+                    "leds_count": 8,
+                    "leds_max": 8,
+                    "leds_min": 8,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "DRAM",
+                    "type": 1
+                }
+            ]
+        },
+        {
+            "active_mode": 0,
+            "colors": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "description": "MSI Mystic Light Device (761-byte)",
+            "display_name": "",
+            "flags": 2,
+            "leds": [
+                {
+                    "name": "JAF LED 1"
+                },
+                {
+                    "name": "JAF LED 2"
+                },
+                {
+                    "name": "JAF LED 3"
+                },
+                {
+                    "name": "JAF LED 4"
+                },
+                {
+                    "name": "JAF LED 5"
+                },
+                {
+                    "name": "JAF LED 6"
+                },
+                {
+                    "name": "JAF LED 7"
+                },
+                {
+                    "name": "JAF LED 8"
+                },
+                {
+                    "name": "JAF LED 9"
+                },
+                {
+                    "name": "JAF LED 10"
+                },
+                {
+                    "name": "JAF LED 11"
+                },
+                {
+                    "name": "JAF LED 12"
+                },
+                {
+                    "name": "JAF LED 13"
+                },
+                {
+                    "name": "JAF LED 14"
+                },
+                {
+                    "name": "JAF LED 15"
+                },
+                {
+                    "name": "JAF LED 16"
+                },
+                {
+                    "name": "JAF LED 17"
+                },
+                {
+                    "name": "JAF LED 18"
+                },
+                {
+                    "name": "JAF LED 19"
+                },
+                {
+                    "name": "JAF LED 20"
+                },
+                {
+                    "name": "JAF LED 21"
+                },
+                {
+                    "name": "JAF LED 22"
+                },
+                {
+                    "name": "JAF LED 23"
+                },
+                {
+                    "name": "JAF LED 24"
+                },
+                {
+                    "name": "JARGB 1 LED 1"
+                },
+                {
+                    "name": "JARGB 1 LED 2"
+                },
+                {
+                    "name": "JARGB 1 LED 3"
+                },
+                {
+                    "name": "JARGB 1 LED 4"
+                },
+                {
+                    "name": "JARGB 1 LED 5"
+                },
+                {
+                    "name": "JARGB 1 LED 6"
+                },
+                {
+                    "name": "JARGB 1 LED 7"
+                },
+                {
+                    "name": "JARGB 1 LED 8"
+                },
+                {
+                    "name": "JARGB 1 LED 9"
+                },
+                {
+                    "name": "JARGB 1 LED 10"
+                },
+                {
+                    "name": "JARGB 1 LED 11"
+                },
+                {
+                    "name": "JARGB 1 LED 12"
+                },
+                {
+                    "name": "JARGB 1 LED 13"
+                },
+                {
+                    "name": "JARGB 1 LED 14"
+                },
+                {
+                    "name": "JARGB 1 LED 15"
+                },
+                {
+                    "name": "JARGB 1 LED 16"
+                },
+                {
+                    "name": "JARGB 1 LED 17"
+                },
+                {
+                    "name": "JARGB 1 LED 18"
+                },
+                {
+                    "name": "JARGB 1 LED 19"
+                },
+                {
+                    "name": "JARGB 1 LED 20"
+                },
+                {
+                    "name": "JARGB 1 LED 21"
+                },
+                {
+                    "name": "JARGB 1 LED 22"
+                },
+                {
+                    "name": "JARGB 1 LED 23"
+                },
+                {
+                    "name": "JARGB 1 LED 24"
+                },
+                {
+                    "name": "JARGB 1 LED 25"
+                },
+                {
+                    "name": "JARGB 1 LED 26"
+                },
+                {
+                    "name": "JARGB 1 LED 27"
+                },
+                {
+                    "name": "JARGB 1 LED 28"
+                },
+                {
+                    "name": "JARGB 1 LED 29"
+                },
+                {
+                    "name": "JARGB 1 LED 30"
+                },
+                {
+                    "name": "JARGB 1 LED 31"
+                },
+                {
+                    "name": "JARGB 1 LED 32"
+                },
+                {
+                    "name": "JARGB 2 LED 1"
+                },
+                {
+                    "name": "JARGB 2 LED 2"
+                },
+                {
+                    "name": "JARGB 2 LED 3"
+                },
+                {
+                    "name": "JARGB 2 LED 4"
+                },
+                {
+                    "name": "JARGB 2 LED 5"
+                },
+                {
+                    "name": "JARGB 2 LED 6"
+                },
+                {
+                    "name": "JARGB 2 LED 7"
+                },
+                {
+                    "name": "JARGB 2 LED 8"
+                },
+                {
+                    "name": "JARGB 2 LED 9"
+                },
+                {
+                    "name": "JARGB 2 LED 10"
+                },
+                {
+                    "name": "JARGB 2 LED 11"
+                },
+                {
+                    "name": "JARGB 2 LED 12"
+                },
+                {
+                    "name": "JARGB 2 LED 13"
+                },
+                {
+                    "name": "JARGB 2 LED 14"
+                },
+                {
+                    "name": "JARGB 2 LED 15"
+                },
+                {
+                    "name": "JARGB 2 LED 16"
+                },
+                {
+                    "name": "JARGB 2 LED 17"
+                },
+                {
+                    "name": "JARGB 2 LED 18"
+                },
+                {
+                    "name": "JARGB 2 LED 19"
+                },
+                {
+                    "name": "JARGB 2 LED 20"
+                },
+                {
+                    "name": "JARGB 2 LED 21"
+                },
+                {
+                    "name": "JARGB 2 LED 22"
+                },
+                {
+                    "name": "JARGB 2 LED 23"
+                },
+                {
+                    "name": "JARGB 2 LED 24"
+                },
+                {
+                    "name": "JARGB 2 LED 25"
+                },
+                {
+                    "name": "JARGB 2 LED 26"
+                },
+                {
+                    "name": "JARGB 2 LED 27"
+                },
+                {
+                    "name": "JARGB 2 LED 28"
+                },
+                {
+                    "name": "JARGB 2 LED 29"
+                },
+                {
+                    "name": "JARGB 2 LED 30"
+                },
+                {
+                    "name": "JARGB 2 LED 31"
+                },
+                {
+                    "name": "JARGB 2 LED 32"
+                },
+                {
+                    "name": "JARGB 3 LED 1"
+                },
+                {
+                    "name": "JARGB 3 LED 2"
+                },
+                {
+                    "name": "JARGB 3 LED 3"
+                },
+                {
+                    "name": "JARGB 3 LED 4"
+                },
+                {
+                    "name": "JARGB 3 LED 5"
+                },
+                {
+                    "name": "JARGB 3 LED 6"
+                },
+                {
+                    "name": "JARGB 3 LED 7"
+                },
+                {
+                    "name": "JARGB 3 LED 8"
+                },
+                {
+                    "name": "JARGB 3 LED 9"
+                },
+                {
+                    "name": "JARGB 3 LED 10"
+                },
+                {
+                    "name": "JARGB 3 LED 11"
+                },
+                {
+                    "name": "JARGB 3 LED 12"
+                },
+                {
+                    "name": "JARGB 3 LED 13"
+                },
+                {
+                    "name": "JARGB 3 LED 14"
+                },
+                {
+                    "name": "JARGB 3 LED 15"
+                },
+                {
+                    "name": "JARGB 3 LED 16"
+                },
+                {
+                    "name": "JARGB 3 LED 17"
+                },
+                {
+                    "name": "JARGB 3 LED 18"
+                },
+                {
+                    "name": "JARGB 3 LED 19"
+                },
+                {
+                    "name": "JARGB 3 LED 20"
+                },
+                {
+                    "name": "JARGB 3 LED 21"
+                },
+                {
+                    "name": "JARGB 3 LED 22"
+                },
+                {
+                    "name": "JARGB 3 LED 23"
+                },
+                {
+                    "name": "JARGB 3 LED 24"
+                },
+                {
+                    "name": "JARGB 3 LED 25"
+                },
+                {
+                    "name": "JARGB 3 LED 26"
+                },
+                {
+                    "name": "JARGB 3 LED 27"
+                },
+                {
+                    "name": "JARGB 3 LED 28"
+                },
+                {
+                    "name": "JARGB 3 LED 29"
+                },
+                {
+                    "name": "JARGB 3 LED 30"
+                },
+                {
+                    "name": "JARGB 3 LED 31"
+                },
+                {
+                    "name": "JARGB 3 LED 32"
+                }
+            ],
+            "location": "HID: /dev/hidraw7",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 10,
+                    "brightness_min": 10,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                }
+            ],
+            "name": "MSI MYSTIC LIGHT",
+            "serial": "7E59240920A2",
+            "type": 0,
+            "vendor": "MSI",
+            "version": "AP/LD  / ",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 4098,
+                    "leds_count": 24,
+                    "leds_max": 240,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "JAF",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4098,
+                    "leds_count": 32,
+                    "leds_max": 240,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "JARGB 1",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4098,
+                    "leds_count": 32,
+                    "leds_max": 240,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "JARGB 2",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4098,
+                    "leds_count": 32,
+                    "leds_max": 240,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "JARGB 3",
+                    "type": 1
+                }
+            ]
+        }
+    ],
+    "profile_name": "mikastiv",
+    "profile_version": 6
+}

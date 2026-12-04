@@ -66,11 +66,11 @@
         "zig-flake": "zig-flake"
       },
       "locked": {
-        "lastModified": 1795980452,
-        "narHash": "sha256-IIu/tDELocAPfqwVZOMD0SLhQSd/A/rOb6lIu5EkkII=",
+        "lastModified": 1796410868,
+        "narHash": "sha256-pO/jFc7+v0V4aBTUDCmYyxqiBF5XJztKGMJWnNBD81A=",
         "ref": "refs/heads/main",
-        "rev": "542462172cdaf3343c5a58a27ab598ffc83dfcea",
-        "revCount": 17,
+        "rev": "09aaaf154ebd105c3b9bb7e4d28052677b19bb17",
+        "revCount": 18,
         "type": "git",
         "url": "https://codeberg.org/mikastiv/flux-pro-display"
       },
@@ -239,11 +239,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795919130,
-        "narHash": "sha256-k4T6GMuEGL219tzJWL8FpZXTVgyVaar3dMR0Ht6d9gE=",
+        "lastModified": 1796325951,
+        "narHash": "sha256-5VY5B55jmOdGe+eooipKTZAARhVu4aVkmxxSuRqHPHg=",
         "owner": "mikastiv",
         "repo": "zig-flake",
-        "rev": "2d0d5a0df9e42b18d9f67246d0ab1c3f2116d0e1",
+        "rev": "08a7e28b4d4590a90edf3effc65e5b510aaf8ad4",
         "type": "github"
       },
       "original": {
