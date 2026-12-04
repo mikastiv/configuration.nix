@@ -43,9 +43,6 @@ right = ["diagnostics", "selections", "register", "position", "file-encoding", "
 default = "trailing"
 tab = "all"
 
-[editor.rainbow-brackets]
-enable = true
-
 [keys.normal]
 C-h = ":buffer-previous"
 C-l = ":buffer-next"
