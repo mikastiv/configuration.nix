@@ -1,6 +1,6 @@
 theme = "Monokai Remastered"
 
-shell-integration-features = "no-cursor, ssh-env"
+shell-integration-features = "no-cursor, ssh-env, ssh-terminfo"
 
 keybind = ctrl+shift+h=previous_tab
 keybind = ctrl+shift+l=next_tab

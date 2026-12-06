@@ -16,8 +16,6 @@
   home.file = {
     ".config/ncdu/config".source = dotfiles/ncdu/config;
     ".config/lazygit/config.yml".source = dotfiles/lazygit/config.yml;
-    # ".config/helix/config.toml".source = dotfiles/helix/config.toml;
-    # ".config/helix/themes/ocean-space.toml".source = dotfiles/helix/themes/ocean-space.toml;
     ".config/mitos" = {
       source = dotfiles/mitos;
       recursive = true;
@@ -25,8 +23,6 @@
     ".config/yazi/yazi.toml".source = dotfiles/yazi/yazi.toml;
     ".config/ghostty/config".source = dotfiles/ghostty/config;
     ".config/starship.toml".source = dotfiles/starship/starship.toml;
-    # ".config/OpenRGB/mikastiv.orp".source = dotfiles/OpenRGB/mikastiv.orp;
-    # ".config/OpenRGB/sizes.ors".source = dotfiles/OpenRGB/sizes.ors;
     ".ssh/config".source = dotfiles/ssh/config;
     ".zig-completions" = {
       source = zig-completions;
@@ -49,19 +45,6 @@
       publicShare = null;
       projects = null;
     };
-
-    # configFile = {
-    #   "autostart/OpenRGB.desktop".text = ''
-    #     [Desktop Entry]
-    #     Categories=Utility;
-    #     Comment=OpenRGB, for controlling RGB lighting.
-    #     Icon=OpenRGB
-    #     Name=OpenRGB
-    #     Terminal=false
-    #     Type=Application
-    #     Exec=/run/current-system/sw/bin/openrgb --profile mikastiv.orp
-    #   '';
-    # };
   };
 
   home.packages = with pkgs; [
@@ -79,6 +62,7 @@
     file
     ghidra
     heroic
+    inferno
     jq
     krita
     lazygit
@@ -91,6 +75,7 @@
     nil
     nixfmt
     ncdu
+    perf
     poppler
     poop
     psmisc
@@ -261,7 +246,6 @@
       };
       ignores = [
         "*.swp"
-        ".direnv"
       ];
       settings = {
         user = {
