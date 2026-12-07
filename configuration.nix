@@ -30,6 +30,7 @@
   boot.loader = {
     limine = {
       enable = true;
+      package = pkgs.limine-full;
       secureBoot.enable = true;
       enrollConfig = true;
       panicOnChecksumMismatch = true;
@@ -139,7 +140,6 @@
   # List packages installed in system profile. To search, run:
   # $ nix search wget
   environment.systemPackages = with pkgs; [
-    limine-full
     sbctl
   ];
 
