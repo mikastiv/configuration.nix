@@ -8,3 +8,4 @@ language-servers = ["bto-lsp"]
 
 [language-server.bto-lsp]
 command = "bto-lsp"
+args = ["-i", "zig-out/include"]
