@@ -63,6 +63,8 @@
 "ui.diagnostic.inline.info" = { fg = "blue" }
 "ui.diagnostic.inline.warning" = { fg = "yellow" }
 "ui.diagnostic.inline.error" = { fg = "red" }
+"ui.breadcrumb" = { bg = "bg-light", fg = "white" }
+"ui.breadcrumb.separator" = { fg = "red" }
 
 "warning" = "yellow"
 "error" = "red"

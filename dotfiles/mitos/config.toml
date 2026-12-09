@@ -13,8 +13,8 @@ enable = false
 [editor.auto-pairs]
 enable = false
 
-# [editor.breadcrumb]
-# enable = true
+[editor.breadcrumb]
+enable = true
 
 [editor.cursor.shape]
 insert = "bar"
