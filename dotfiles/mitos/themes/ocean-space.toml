@@ -1,4 +1,5 @@
-# Author: mikastiv
+# Author: mikastiv <mikastiv@outlook.com>
+# License: MIT (see licenses/ocean-space.license)
 
 "attribute" = "red"
 "type" = "orange"
@@ -65,6 +66,7 @@
 "ui.diagnostic.inline.error" = { fg = "red" }
 "ui.breadcrumb" = { bg = "bg-light", fg = "white" }
 "ui.breadcrumb.separator" = { fg = "red" }
+"ui.link" = { modifiers = ["underlined"] }
 
 "warning" = "yellow"
 "error" = "red"
