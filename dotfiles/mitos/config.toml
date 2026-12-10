@@ -6,6 +6,7 @@ default-line-ending = "lf"
 icons = true
 trim-trailing-whitespace = true
 indent-heuristic = "simple"
+restore-session = true
 
 [editor.lsp.semantic-tokens]
 enable = false
@@ -20,6 +21,9 @@ enable = true
 insert = "bar"
 select = "underline"
 
+[editor.files]
+persistent-undo = true
+
 [editor.file-picker]
 hidden = false
 
@@ -28,7 +32,7 @@ render = true
 skip-levels = 1
 
 [editor.rulers]
-columns = [101]
+columns = [111]
 
 [editor.scroll]
 padding = 8
@@ -41,7 +45,6 @@ right = ["diagnostics", "selections", "register", "position", "file-encoding", "
 
 [editor.whitespace.render]
 default = "trailing"
-tab = "all"
 
 [keys.normal]
 C-h = ":buffer-previous"
@@ -66,6 +69,3 @@ A-down = ["move_lines_down"]
 
 [keys.normal.space]
 q = ":quit"
-
-[keys.insert]
-C-s = ["normal_mode", ":write"]

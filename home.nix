@@ -16,8 +16,11 @@
   home.file = {
     ".config/ncdu/config".source = dotfiles/ncdu/config;
     ".config/lazygit/config.yml".source = dotfiles/lazygit/config.yml;
-    ".config/mitos" = {
-      source = dotfiles/mitos;
+    ".config/mitos/config.toml".source = dotfiles/mitos/config.toml;
+    ".config/mitos/languages.toml".source = dotfiles/mitos/languages.toml;
+    # ".config/mitos/themes/ocean-space.toml".source = dotfiles/mitos/themes/ocean-space.toml;
+    ".config/mitos/runtime" = {
+      source = dotfiles/mitos/runtime;
       recursive = true;
     };
     ".config/yazi/yazi.toml".source = dotfiles/yazi/yazi.toml;
