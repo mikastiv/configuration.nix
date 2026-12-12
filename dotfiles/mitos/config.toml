@@ -23,6 +23,7 @@ select = "underline"
 
 [editor.files]
 persistent-undo = true
+recover-unsaved = true
 
 [editor.file-picker]
 hidden = false
