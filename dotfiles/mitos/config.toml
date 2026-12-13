@@ -55,6 +55,7 @@ C-q = ":buffer-close"
 C-d = ["page_cursor_half_down", "center_view_vertically"]
 C-u = ["page_cursor_half_up", "center_view_vertically"]
 C-j = "save_selection"
+C-m = "add_to_quicklist"
 X = "extend_line_above"
 ret = ["open_below", "normal_mode"]
 S-ret = ["open_above", "normal_mode"]
@@ -70,3 +71,7 @@ A-down = ["move_lines_down"]
 
 [keys.normal.space]
 q = ":quit"
+m = "quicklist_picker"
+
+[keys.quicklist-picker]
+C-q = "remove_entry"
