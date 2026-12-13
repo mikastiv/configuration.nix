@@ -16,7 +16,7 @@
       "flakes"
     ];
     auto-optimise-store = true;
-    download-buffer-size = 268435500; # 256 Mib
+    download-buffer-size = 256 * 1024 * 1024; # 256 Mib
   };
 
   # Garbage collect
@@ -24,30 +24,6 @@
     automatic = true;
     dates = "weekly";
     options = "--delete-older-than 14d";
-  };
-
-  # Bootloader.
-  boot.loader = {
-    limine = {
-      enable = true;
-      package = pkgs.limine-full;
-      secureBoot.enable = true;
-      enrollConfig = true;
-      panicOnChecksumMismatch = true;
-      maxGenerations = 16;
-      extraEntries = ''
-        /Windows Boot Manager
-            protocol: efi
-            path: boot():/EFI/Microsoft/Boot/bootmgfw.efi
-            comment: Windows 11
-
-      '';
-      style.wallpapers = [
-        pkgs.nixos-artwork.wallpapers.nineish-dark-gray.kdeFilePath
-      ];
-    };
-    efi.canTouchEfiVariables = true;
-    timeout = 15;
   };
 
   # Plymouth
@@ -73,9 +49,6 @@
   # Bluetooth
   hardware.bluetooth.enable = true;
   hardware.bluetooth.powerOnBoot = true;
-
-  # QMK
-  hardware.keyboard.qmk.enable = true;
 
   networking.hostName = "${host}"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
@@ -164,11 +137,6 @@
   #   enable = true;
   #   enableSSHSupport = true;
   # };
-
-  # List services that you want to enable:
-
-  # Enable the OpenSSH daemon.
-  # services.openssh.enable = true;
 
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];

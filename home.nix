@@ -82,7 +82,6 @@
     poppler
     poop
     psmisc
-    qmk
     renderdoc
     ripgrep
     tinyxxd

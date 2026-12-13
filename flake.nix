@@ -80,11 +80,14 @@
           ./configuration.nix
           ./hardware-configuration.nix
 
-          ./modules/plasma.nix
+          ./modules/limine.nix
+
           ./modules/1password.nix
-          ./modules/steam.nix
-          ./modules/openrgb.nix
           ./modules/flux-pro-display.nix
+          ./modules/openrgb.nix
+          ./modules/plasma.nix
+          ./modules/qmk.nix
+          ./modules/steam.nix
           ./modules/virtualisation.nix
           # ./modules/certificate.nix
           # ./modules/clamav.nix
