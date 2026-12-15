@@ -59,6 +59,7 @@
     bat
     btop
     discord
+    dix
     dolphin-emu
     fastfetch
     fd
