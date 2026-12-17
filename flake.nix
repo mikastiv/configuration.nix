@@ -34,6 +34,11 @@
       url = "git+https://codeberg.org/mikastiv/flux-pro-display";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    raddebugger = {
+      url = "git+https://github.com/mikastiv/raddebugger-flake";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
   };
 
   outputs =
@@ -46,6 +51,7 @@
       zig-completions,
       ziginit,
       flux-pro-display,
+      raddebugger,
       ...
     }@inputs:
     let
@@ -103,6 +109,7 @@
             home-manager.extraSpecialArgs = {
               inherit username;
               inherit unstablePkgs;
+              inherit raddebugger;
               inherit mitos;
               inherit zig-completions;
               inherit ziginit;

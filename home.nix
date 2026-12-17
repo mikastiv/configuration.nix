@@ -4,6 +4,7 @@
   unstablePkgs,
   username,
   mitos,
+  raddebugger,
   zig-completions,
   ziginit,
   ...
@@ -52,13 +53,13 @@
 
   home.packages = with pkgs; [
     unstablePkgs.codex
+    unstablePkgs.discord
     unstablePkgs.godot
     unstablePkgs.kicad
     unstablePkgs.osu-lazer-bin
     amdgpu_top
     bat
     btop
-    discord
     dix
     dolphin-emu
     fastfetch
@@ -94,6 +95,7 @@
     _7zz
 
     mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
+    raddebugger.packages.${pkgs.stdenv.hostPlatform.system}.default
     ziginit.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
