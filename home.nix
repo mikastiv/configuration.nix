@@ -77,7 +77,7 @@
     man-pages-posix
     mupen64plus
     musescore-evolution
-    nil
+    nixd
     nixfmt
     ncdu
     perf
@@ -86,6 +86,7 @@
     psmisc
     renderdoc
     ripgrep
+    television
     tinyxxd
     tokei
     transcribe
@@ -129,6 +130,16 @@
       shellWrapperName = "yy";
     };
 
+    nix-search-tv = {
+      enable = true;
+      enableTelevisionIntegration = true;
+      settings.indexes = [
+        "nixpkgs"
+        "nixos"
+        "home-manager"
+      ];
+    };
+
     thunderbird = {
       enable = true;
       profiles.${username} = {
@@ -147,6 +158,7 @@
       shellAliases = {
         ls = "eza";
         cat = "bat";
+        ns = "tv nix-search-tv";
         nix-rebuild = "sudo nixos-rebuild switch --flake /home/${username}/.flake#nixos";
       };
       completionInit = ''
