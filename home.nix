@@ -86,7 +86,6 @@
     psmisc
     renderdoc
     ripgrep
-    television
     tinyxxd
     tokei
     transcribe
@@ -132,7 +131,6 @@
 
     nix-search-tv = {
       enable = true;
-      enableTelevisionIntegration = true;
       settings.indexes = [
         "nixpkgs"
         "nixos"
@@ -158,7 +156,7 @@
       shellAliases = {
         ls = "eza";
         cat = "bat";
-        ns = "tv nix-search-tv";
+        ns = "nix-search-tv print | fzf --preview 'nix-search-tv preview {}'";
         nix-rebuild = "sudo nixos-rebuild switch --flake /home/${username}/.flake#nixos";
       };
       completionInit = ''
