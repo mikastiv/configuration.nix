@@ -6,3 +6,5 @@ keybind = ctrl+shift+h=previous_tab
 keybind = ctrl+shift+l=next_tab
 
 resize-overlay = never
+
+unfocused-split-opacity = 1
