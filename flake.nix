@@ -10,6 +10,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    hyprland = {
+      url = "github:hyprwm/Hyprland/v0.57.2";
+    };
+
     nur = {
       url = "github:nix-community/NUR";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -88,10 +92,12 @@
 
           ./modules/limine.nix
 
+          ./modules/plasma.nix
+          # ./modules/hyprland.nix
+
           ./modules/1password.nix
           ./modules/flux-pro-display.nix
           ./modules/openrgb.nix
-          ./modules/plasma.nix
           ./modules/qmk.nix
           ./modules/steam.nix
           ./modules/virtualisation.nix

@@ -36,8 +36,9 @@
 
   home.sessionPath = [ ];
   home.sessionVariables = {
-    NIXOS_OZONE_WL = "1";
     EDITOR = "ms";
+    NIXOS_OZONE_WL = "1";
+    MOZ_ENABLE_WAYLAND = "1";
   };
 
   xdg = {
@@ -57,6 +58,8 @@
     unstablePkgs.godot
     unstablePkgs.kicad
     unstablePkgs.osu-lazer-bin
+    unstablePkgs.renderdoc
+    unstablePkgs.rgp
     amdgpu_top
     bat
     btop
@@ -84,7 +87,6 @@
     poppler
     poop
     psmisc
-    renderdoc
     ripgrep
     tinyxxd
     tokei
@@ -97,6 +99,7 @@
     mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
     raddebugger.packages.${pkgs.stdenv.hostPlatform.system}.default
     ziginit.packages.${pkgs.stdenv.hostPlatform.system}.default
+
   ];
 
   programs = {
@@ -131,11 +134,16 @@
 
     nix-search-tv = {
       enable = true;
-      settings.indexes = [
-        "nixpkgs"
-        "nixos"
-        "home-manager"
-      ];
+      package = (
+        pkgs.writeShellApplication {
+          name = "ns";
+          runtimeInputs = [
+            pkgs.fzf
+            pkgs.nix-search-tv
+          ];
+          text = builtins.readFile "${pkgs.nix-search-tv.src}/nixpkgs.sh";
+        }
+      );
     };
 
     thunderbird = {
@@ -156,7 +164,6 @@
       shellAliases = {
         ls = "eza";
         cat = "bat";
-        ns = "nix-search-tv print | fzf --preview 'nix-search-tv preview {}'";
         nix-rebuild = "sudo nixos-rebuild switch --flake /home/${username}/.flake#nixos";
       };
       completionInit = ''
