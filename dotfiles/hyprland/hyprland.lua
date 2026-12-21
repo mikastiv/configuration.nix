@@ -111,7 +111,6 @@ hl.bind(secondaryMod .. " + C", hl.dsp.exec_cmd("dms ipc call color-picker toggl
 hl.bind(secondaryMod .. " + N", hl.dsp.exec_cmd("dms ipc call night toggle"))
 
 -- === Security ===
-hl.bind(secondaryMod .. " + L", hl.dsp.exec_cmd("dms ipc call lock lock"))
 hl.bind("CTRL + ALT + Delete", hl.dsp.exec_cmd("dms ipc call processlist focusOrToggle"))
 
 -- === Window Management ===
