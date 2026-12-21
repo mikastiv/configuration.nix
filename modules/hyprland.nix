@@ -20,10 +20,7 @@ in
   programs.dux-search.enable = true;
 
   environment.systemPackages = with pkgs; [
-    dux-gop
-    hyprshutdown
-    kdePackages.dolphin
-    kdePackages.gwenview
+    swayimg
   ];
 
   # services.displayManager.ly.enable = true;
@@ -33,6 +30,8 @@ in
   };
 
   services.power-profiles-daemon.enable = true;
+  services.udisks2.enable = true;
+  services.gvfs.enable = true;
 
   hardware.graphics = {
     package = hyprland-legacyPkgs.mesa;

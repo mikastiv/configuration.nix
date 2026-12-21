@@ -65,6 +65,7 @@
     btop
     dix
     dolphin-emu
+    dux-gop
     fastfetch
     fd
     file
