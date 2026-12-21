@@ -92,8 +92,8 @@
 
           ./modules/limine.nix
 
-          ./modules/plasma.nix
-          # ./modules/hyprland.nix
+          # ./modules/plasma.nix
+          ./modules/hyprland.nix
 
           ./modules/1password.nix
           ./modules/flux-pro-display.nix

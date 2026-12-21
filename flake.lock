@@ -636,11 +636,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797476264,
-        "narHash": "sha256-bG0l3yhySQ1t3PaeBxXZfjiRjqooj3Fz7NOc/sO9gjA=",
+        "lastModified": 1797753820,
+        "narHash": "sha256-pf83WCSE7oEeXp29Szb0ab20HAqdTpMeDLCni1lY0IE=",
         "ref": "refs/heads/main",
-        "rev": "7e4fde6e9525d5c03727cad5e8ad7744fd3acb89",
-        "revCount": 3,
+        "rev": "e146205a1a23b220a03dac3ab19353e69b16be1d",
+        "revCount": 4,
         "type": "git",
         "url": "https://github.com/mikastiv/raddebugger-flake"
       },

@@ -14,23 +14,25 @@ in
     portalPackage = hyprland-pkgs.xdg-desktop-portal-hyprland;
   };
 
+  programs.dux-shell.enable = true;
+  programs.dux-files.enable = true;
+  programs.dux-calendar.enable = true;
+  programs.dux-search.enable = true;
+
   environment.systemPackages = with pkgs; [
-    hyprpaper
-    hyprlauncher
-    hypridle
-    hyprlock
-    hyprsunset
-    hyprpolkitagent
+    dux-gop
     hyprshutdown
-    pavucontrol
-    waybar
     kdePackages.dolphin
-    kdePackages.spectacle
     kdePackages.gwenview
   ];
 
-  boot.consoleLogLevel = 3; # hide warning messages about my headset in login screen
-  services.displayManager.ly.enable = true;
+  # services.displayManager.ly.enable = true;
+  services.displayManager.dux-greeter = {
+    enable = true;
+    compositor.name = "hyprland";
+  };
+
+  services.power-profiles-daemon.enable = true;
 
   hardware.graphics = {
     package = hyprland-legacyPkgs.mesa;

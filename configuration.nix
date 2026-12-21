@@ -35,6 +35,8 @@
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
+  boot.consoleLogLevel = 3; # hide warning messages about my headset in login screen
+
   # Disable hibernate and sleep
   systemd.targets = {
     sleep.enable = false;
