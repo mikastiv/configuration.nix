@@ -6,6 +6,8 @@ let
     inputs.hyprland.inputs.nixpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 in
 {
+  imports = [ inputs.dms-plugin-registry.nixosModules.default ];
+
   programs.hyprland = {
     enable = true;
     xwayland.enable = true;
@@ -14,7 +16,12 @@ in
     portalPackage = hyprland-pkgs.xdg-desktop-portal-hyprland;
   };
 
-  programs.dux-shell.enable = true;
+  programs.dux-shell = {
+    enable = true;
+    plugins = {
+      amdGpuMonitor.enable = true;
+    };
+  };
   programs.dux-files.enable = true;
   programs.dux-calendar.enable = true;
   programs.dux-search.enable = true;
@@ -22,6 +29,7 @@ in
   environment.systemPackages = with pkgs; [
     swayimg
     bibata-cursors
+    libnotify
   ];
 
   # services.displayManager.ly.enable = true;
