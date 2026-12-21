@@ -95,13 +95,17 @@ hl.env("QT_QPA_PLATFORMTHEME", "gtk3")
 hl.env("QT_QPA_PLATFORMTHEME_QT6", "gtk3")
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
 
-local terminal = "ghostty"
 local mainMod = "SUPER"
 local secondaryMod = mainMod .. " + CTRL"
+local terminal = "ghostty"
+local fileManager = "dfiles"
+local launcher = "dms ipc call spotlight toggle"
 
 -- === Application Launchers ===
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("ghostty"))
-hl.bind(mainMod .. " + space", hl.dsp.exec_cmd("dms ipc call spotlight toggle"))
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
+hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(launcher))
+hl.bind(mainMod .. " + space", hl.dsp.exec_cmd(launcher))
 hl.bind(secondaryMod .. " + space", hl.dsp.exec_cmd("dms ipc call spotlight-bar toggle"))
 hl.bind(mainMod .. " + comma", hl.dsp.exec_cmd("dms ipc call settings focusOrToggle"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("dms ipc call notifications toggle"))
