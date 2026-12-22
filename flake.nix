@@ -110,25 +110,23 @@
           # ./modules/clamav.nix
 
           flux-pro-display.nixosModules.default
-
-          home-manager.nixosModules.home-manager
-          {
-            home-manager.useGlobalPkgs = true;
-            home-manager.useUserPackages = true;
-            home-manager.users.${username} = ./home.nix;
-            home-manager.backupFileExtension = "backup";
-            home-manager.extraSpecialArgs = {
-              inherit username;
-              inherit host;
-              inherit unstablePkgs;
-              inherit raddebugger;
-              inherit mitos;
-              inherit zig-completions;
-              inherit ziginit;
-            };
-          }
-
         ];
+      };
+
+      homeConfigurations.${username} = home-manager.lib.homeManagerConfiguration {
+        inherit pkgs;
+
+        extraSpecialArgs = {
+          inherit username;
+          inherit host;
+          inherit unstablePkgs;
+          inherit raddebugger;
+          inherit mitos;
+          inherit zig-completions;
+          inherit ziginit;
+        };
+
+        modules = [ ./home.nix ];
       };
     };
 }

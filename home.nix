@@ -14,6 +14,7 @@
 {
   home.username = "${username}";
   home.homeDirectory = "/home/${username}";
+  home.backupFileExtension = "backup";
 
   home.file = {
     ".config/ncdu/config".source = dotfiles/ncdu/config;
@@ -124,6 +125,13 @@
       enableZshIntegration = true;
       enableGitIntegration = true;
       nix-direnv.enable = true;
+    };
+
+    nh = {
+      enable = true;
+      clean.enable = true;
+      clean.extraArgs = "--keep 10 --keep-since 5d";
+      flake = "/home/${username}/.flake";
     };
 
     eza = {
