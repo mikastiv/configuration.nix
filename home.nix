@@ -151,20 +151,6 @@
       shellWrapperName = "yy";
     };
 
-    nix-search-tv = {
-      enable = true;
-      package = (
-        pkgs.writeShellApplication {
-          name = "ns";
-          runtimeInputs = [
-            pkgs.fzf
-            pkgs.nix-search-tv
-          ];
-          text = builtins.readFile "${pkgs.nix-search-tv.src}/nixpkgs.sh";
-        }
-      );
-    };
-
     thunderbird = {
       enable = true;
       profiles.${username} = {
