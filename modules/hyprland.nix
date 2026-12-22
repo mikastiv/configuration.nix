@@ -1,4 +1,9 @@
-{ pkgs, inputs, ... }:
+{
+  pkgs,
+  inputs,
+  username,
+  ...
+}:
 
 let
   hyprland-pkgs = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system};
@@ -50,6 +55,7 @@ in
   services.displayManager.dux-greeter = {
     enable = true;
     compositor.name = "hyprland";
+    configHome = "/home/${username}";
   };
 
   services.power-profiles-daemon.enable = true;

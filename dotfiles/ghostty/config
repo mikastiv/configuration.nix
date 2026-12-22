@@ -1,4 +1,4 @@
-theme = "Monokai Remastered"
+theme = "dankcolors"
 
 shell-integration-features = "no-cursor, ssh-env, ssh-terminfo"
 
