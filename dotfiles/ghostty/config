@@ -8,3 +8,7 @@ keybind = ctrl+shift+l=next_tab
 resize-overlay = never
 
 unfocused-split-opacity = 1
+
+background-opacity = 0.7
+background-opacity-cells = true
+background-blur = true
