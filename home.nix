@@ -224,6 +224,8 @@
           "signon.autofillForms" = false;
           "signon.generation.enabled" = false;
           "signon.management.page.enabled" = false;
+
+          "widget.use-xdg-desktop-portal.file-picker" = 1;
         };
 
         search = {

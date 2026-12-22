@@ -22,7 +22,23 @@ in
       amdGpuMonitor.enable = true;
     };
   };
-  programs.dux-files.enable = true;
+
+  programs.dux-files = {
+    enable = true;
+    portal.enable = true;
+  };
+
+  xdg.mime.defaultApplications = {
+    "inode/directory" = [ "dev.duxlabs.files.desktop" ];
+  };
+  xdg.portal.config.hyprland = {
+    default = [
+      "hyprland"
+      "gtk"
+    ];
+    "org.freedesktop.impl.portal.FileChooser" = [ "dfiles" ];
+  };
+
   programs.dux-calendar.enable = true;
   programs.dux-search.enable = true;
 
