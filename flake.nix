@@ -119,6 +119,7 @@
             home-manager.backupFileExtension = "backup";
             home-manager.extraSpecialArgs = {
               inherit username;
+              inherit host;
               inherit unstablePkgs;
               inherit raddebugger;
               inherit mitos;

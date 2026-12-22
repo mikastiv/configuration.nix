@@ -66,6 +66,9 @@
   # CUPS to print documents.
   services.printing.enable = false;
 
+  # Firmware updates
+  services.fwupd.enable = true;
+
   # Fstrim for SSDs
   services.fstrim.enable = true;
 

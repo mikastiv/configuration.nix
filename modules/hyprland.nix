@@ -29,10 +29,8 @@ in
   environment.systemPackages = with pkgs; [
     swayimg
     bibata-cursors
-    libnotify
   ];
 
-  # services.displayManager.ly.enable = true;
   services.displayManager.dux-greeter = {
     enable = true;
     compositor.name = "hyprland";

@@ -88,6 +88,7 @@ require("dms.cursor")
 require("dms.input")
 require("dms.windowrules")
 -- require("dms.binds")
+-- require("dms.binds-user")
 
 -- === Environment ===
 hl.env("QT_QPA_PLATFORM", "wayland")

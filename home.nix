@@ -3,6 +3,7 @@
   config,
   unstablePkgs,
   username,
+  host,
   mitos,
   raddebugger,
   zig-completions,
@@ -19,7 +20,6 @@
     ".config/lazygit/config.yml".source = dotfiles/lazygit/config.yml;
     ".config/mitos/config.toml".source = dotfiles/mitos/config.toml;
     ".config/mitos/languages.toml".source = dotfiles/mitos/languages.toml;
-    # ".config/mitos/themes/ocean-space.toml".source = dotfiles/mitos/themes/ocean-space.toml;
     ".config/mitos/runtime" = {
       source = dotfiles/mitos/runtime;
       recursive = true;
@@ -53,34 +53,24 @@
   };
 
   home.packages = with pkgs; [
-    unstablePkgs.codex
-    unstablePkgs.discord
     unstablePkgs.godot
     unstablePkgs.kicad
     unstablePkgs.osu-lazer-bin
     unstablePkgs.renderdoc
     unstablePkgs.rgp
     amdgpu_top
-    bat
-    btop
     dix
     dolphin-emu
     dux-gop
-    fastfetch
-    fd
     file
     ghidra
     heroic
     inferno
-    jq
     krita
-    lazygit
     lm_sensors
-    man
     man-pages
     man-pages-posix
     mupen64plus
-    musescore-evolution
     nixd
     nixfmt
     ncdu
@@ -88,7 +78,6 @@
     poppler
     poop
     psmisc
-    ripgrep
     tinyxxd
     tokei
     transcribe
@@ -100,10 +89,32 @@
     mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
     raddebugger.packages.${pkgs.stdenv.hostPlatform.system}.default
     ziginit.packages.${pkgs.stdenv.hostPlatform.system}.default
-
   ];
 
   programs = {
+    bat.enable = true;
+    btop.enable = true;
+    fastfetch.enable = true;
+    jq.enable = true;
+    lazygit.enable = true;
+    man.enable = true;
+    ripgrep.enable = true;
+
+    fd = {
+      enable = true;
+      hidden = true;
+    };
+
+    codex = {
+      enable = true;
+      package = unstablePkgs.codex;
+    };
+
+    discord = {
+      enable = true;
+      package = unstablePkgs.discord;
+    };
+
     starship = {
       enable = true;
       enableZshIntegration = true;
@@ -165,7 +176,7 @@
       shellAliases = {
         ls = "eza";
         cat = "bat";
-        nix-rebuild = "sudo nixos-rebuild switch --flake /home/${username}/.flake#nixos";
+        nix-rebuild = "sudo nixos-rebuild switch --flake /home/${username}/.flake#${host}";
       };
       completionInit = ''
         fpath=(/home/${username}/.zig-completions $fpath)
