@@ -74,7 +74,7 @@
         overlays = [ nur.overlays.default ];
       };
 
-      unstablePkgs = import nixpkgs-unstable {
+      pkgs-unstable = import nixpkgs-unstable {
         inherit system;
         config.allowUnfree = true;
       };
@@ -88,7 +88,7 @@
           inherit inputs;
           inherit host;
           inherit username;
-          inherit unstablePkgs;
+          inherit pkgs-unstable;
         };
 
         modules = [
@@ -119,7 +119,7 @@
         extraSpecialArgs = {
           inherit username;
           inherit host;
-          inherit unstablePkgs;
+          inherit pkgs-unstable;
           inherit raddebugger;
           inherit mitos;
           inherit zig-completions;

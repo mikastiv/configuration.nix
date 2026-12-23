@@ -1,7 +1,7 @@
 {
   pkgs,
   config,
-  unstablePkgs,
+  pkgs-unstable,
   username,
   host,
   mitos,
@@ -53,11 +53,11 @@
   };
 
   home.packages = with pkgs; [
-    unstablePkgs.godot
-    unstablePkgs.kicad
-    unstablePkgs.osu-lazer-bin
-    unstablePkgs.renderdoc
-    unstablePkgs.rgp
+    pkgs-unstable.godot
+    pkgs-unstable.kicad
+    pkgs-unstable.osu-lazer-bin
+    pkgs-unstable.renderdoc
+    pkgs-unstable.rgp
     amdgpu_top
     dix
     dolphin-emu
@@ -107,12 +107,12 @@
 
     codex = {
       enable = true;
-      package = unstablePkgs.codex;
+      package = pkgs-unstable.codex;
     };
 
     discord = {
       enable = true;
-      package = unstablePkgs.discord;
+      package = pkgs-unstable.discord;
     };
 
     starship = {
