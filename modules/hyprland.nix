@@ -47,9 +47,19 @@ in
   programs.dux-calendar.enable = true;
   programs.dux-search.enable = true;
 
+  qt.enable = true;
+
+  environment.sessionVariables = {
+    QT_QPA_PLATFORM = "wayland";
+    QT_QPA_PLATFORMTHEME = "qtengine";
+    ELECTRON_OZONE_PLATFORM_HINT = "auto";
+  };
+
   environment.systemPackages = with pkgs; [
     swayimg
     bibata-cursors
+    adw-gtk3
+    qtengine
   ];
 
   services.displayManager.dux-greeter = {
