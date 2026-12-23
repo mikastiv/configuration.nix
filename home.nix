@@ -15,6 +15,7 @@
   home.username = "${username}";
   home.homeDirectory = "/home/${username}";
   home.backupFileExtension = "backup";
+  home.overwriteBackup = true;
 
   home.file = {
     ".config/ncdu/config".source = dotfiles/ncdu/config;
