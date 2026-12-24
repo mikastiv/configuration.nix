@@ -7,6 +7,7 @@ icons = true
 trim-trailing-whitespace = true
 indent-heuristic = "simple"
 restore-session = true
+continue-comments = false
 
 [editor.lsp.semantic-tokens]
 enable = false
