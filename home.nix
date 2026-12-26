@@ -94,12 +94,20 @@
 
   programs = {
     bat.enable = true;
-    btop.enable = true;
     fastfetch.enable = true;
     jq.enable = true;
     lazygit.enable = true;
     man.enable = true;
     ripgrep.enable = true;
+
+    btop = {
+      enable = true;
+      settings = {
+        color_theme = "TTY";
+        theme_background = false;
+        tty_mode = false;
+      };
+    };
 
     fd = {
       enable = true;
