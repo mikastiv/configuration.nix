@@ -42,15 +42,13 @@
     NIXOS_OZONE_WL = "1";
   };
 
-  xdg = {
-    userDirs = {
-      enable = true;
-      createDirectories = true;
-      setSessionVariables = true;
-      templates = null;
-      publicShare = null;
-      projects = null;
-    };
+  xdg.userDirs = {
+    enable = true;
+    createDirectories = true;
+    setSessionVariables = true;
+    templates = null;
+    publicShare = null;
+    projects = null;
   };
 
   home.packages = with pkgs; [
@@ -218,8 +216,7 @@
         isDefault = true;
 
         settings = {
-          # Restore tabs on startup
-          "browser.startup.page" = 3;
+          "browser.startup.page" = 3; # Restore tabs on startup
           "browser.toolbars.bookmarks.visibility" = "always";
 
           "signon.rememberSignons" = false;
@@ -235,28 +232,6 @@
           force = true;
 
           engines = {
-            nix-packages = {
-              name = "Nix Packages";
-              urls = [
-                {
-                  template = "https://search.nixos.org/packages";
-                  params = [
-                    {
-                      name = "type";
-                      value = "packages";
-                    }
-                    {
-                      name = "query";
-                      value = "{searchTerms}";
-                    }
-                  ];
-                }
-              ];
-
-              icon = "${pkgs.nixos-icons}/share/icons/hicolor/scalable/apps/nix-snowflake.svg";
-              definedAliases = [ "@np" ];
-            };
-
             bing.metaData.hidden = true;
           };
         };
@@ -282,9 +257,7 @@
         signByDefault = true;
         signer = "/run/current-system/sw/bin/op-ssh-sign";
       };
-      ignores = [
-        "*.swp"
-      ];
+      ignores = [ "*.swp" ];
       settings = {
         user = {
           email = "mikastiv@outlook.com";
@@ -328,19 +301,6 @@
     };
   };
 
-  imports = [
-  ];
-
-  # This value determines the Home Manager release that your
-  # configuration is compatible with. This helps avoid breakage
-  # when a new Home Manager release introduces backwards
-  # incompatible changes.
-  #
-  # You can update Home Manager without changing this value. See
-  # the Home Manager release notes for a list of state version
-  # changes in each release.
   home.stateVersion = "25.05";
-
-  # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
 }

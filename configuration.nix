@@ -34,7 +34,6 @@
 
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
-
   boot.consoleLogLevel = 3; # hide warning messages about my headset in login screen
 
   # Disable hibernate and sleep
@@ -49,16 +48,21 @@
   hardware.graphics.enable = true;
 
   # Bluetooth
-  hardware.bluetooth.enable = true;
-  hardware.bluetooth.powerOnBoot = true;
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = true;
+  };
 
   # Enable networking
-  networking.hostName = "${host}"; # Define your hostname.
-  networking.networkmanager = {
-    enable = true;
-    plugins = [ pkgs.networkmanager-openvpn ];
+  networking = {
+    hostName = "${host}";
+    firewall.enable = true;
+
+    networkmanager = {
+      enable = true;
+      plugins = [ pkgs.networkmanager-openvpn ];
+    };
   };
-  networking.firewall.enable = true;
 
   # Set your time zone.
   time.timeZone = "America/Moncton";
@@ -102,7 +106,6 @@
 
   # Use zsh
   programs.zsh.enable = true;
-  environment.shells = [ pkgs.zsh ];
   users.defaultUserShell = pkgs.zsh;
 
   # Nix-ld for dynamic binaries
@@ -114,11 +117,5 @@
     nerd-fonts.jetbrains-mono
   ];
 
-  # This value determines the NixOS release from which the default
-  # settings for stateful data, like file locations and database versions
-  # on your system were taken. It‘s perfectly fine and recommended to leave
-  # this value at the release version of the first install of this system.
-  # Before changing this value read the documentation for this option
-  # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
-  system.stateVersion = "25.05"; # Did you read the comment?
+  system.stateVersion = "25.05";
 }
