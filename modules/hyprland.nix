@@ -58,6 +58,7 @@ in
   environment.systemPackages = with pkgs; [
     swayimg
     bibata-cursors
+    papirus-icon-theme
     adw-gtk3
     qtengine
   ];
