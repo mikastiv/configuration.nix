@@ -45,8 +45,12 @@
     };
 
     raddebugger = {
-      url = "git+https://github.com/mikastiv/raddebugger-flake";
+      url = "github:mikastiv/raddebugger-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
+    flectar-mail = {
+      url = "github:mikastiv/flectar-mail-flake";
     };
   };
 
@@ -56,11 +60,7 @@
       nixpkgs-unstable,
       home-manager,
       nur,
-      mitos,
-      zig-completions,
-      ziginit,
       flux-pro-display,
-      raddebugger,
       ...
     }@inputs:
     let
@@ -120,10 +120,7 @@
           inherit username;
           inherit host;
           inherit pkgs-unstable;
-          inherit raddebugger;
-          inherit mitos;
-          inherit zig-completions;
-          inherit ziginit;
+          inherit inputs;
         };
 
         modules = [ ./home.nix ];

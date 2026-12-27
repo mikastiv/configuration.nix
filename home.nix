@@ -4,10 +4,7 @@
   pkgs-unstable,
   username,
   host,
-  mitos,
-  raddebugger,
-  zig-completions,
-  ziginit,
+  inputs,
   ...
 }:
 
@@ -31,7 +28,7 @@
     ".config/starship.toml".source = dotfiles/starship/starship.toml;
     ".ssh/config".source = dotfiles/ssh/config;
     ".zig-completions" = {
-      source = zig-completions;
+      source = inputs.zig-completions;
       recursive = true;
     };
   };
@@ -85,9 +82,10 @@
     wl-clipboard
     _7zz
 
-    mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
-    raddebugger.packages.${pkgs.stdenv.hostPlatform.system}.default
-    ziginit.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.raddebugger.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.ziginit.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.flectar-mail.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   programs = {
