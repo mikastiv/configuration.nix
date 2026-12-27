@@ -15,15 +15,6 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
-    hyprland = {
-      url = "github:hyprwm/Hyprland/v0.57.2";
-    };
-
-    dms = {
-      url = "github:duxlabs-dev/dux-shell/v2.2.1";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
-
     dms-plugin-registry = {
       url = "github:duxlabs-dev/dux-plugin-registry";
       inputs.nixpkgs.follows = "nixpkgs-unstable";

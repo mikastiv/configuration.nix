@@ -1,15 +1,10 @@
 {
-  pkgs,
+  pkgs-unstable,
   inputs,
   username,
   ...
 }:
 
-let
-  hyprland-pkgs = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system};
-  hyprland-legacyPkgs =
-    inputs.hyprland.inputs.nixpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system};
-in
 {
   imports = [ inputs.dms-plugin-registry.nixosModules.default ];
 
@@ -17,13 +12,13 @@ in
     enable = true;
     xwayland.enable = true;
 
-    package = hyprland-pkgs.hyprland;
-    portalPackage = hyprland-pkgs.xdg-desktop-portal-hyprland;
+    package = pkgs-unstable.hyprland;
+    portalPackage = pkgs-unstable.xdg-desktop-portal-hyprland;
   };
 
   programs.dux-shell = {
     enable = true;
-    package = inputs.dms.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    package = pkgs-unstable.dux-shell;
     plugins = {
       amdGpuMonitor.enable = true;
     };
@@ -32,6 +27,17 @@ in
   programs.dux-files = {
     enable = true;
     portal.enable = true;
+    package = pkgs-unstable.dux-files;
+  };
+
+  programs.dux-calendar = {
+    enable = true;
+    package = pkgs-unstable.dux-calendar;
+  };
+
+  programs.dux-search = {
+    enable = true;
+    package = pkgs-unstable.dux-search;
   };
 
   xdg.mime.defaultApplications = {
@@ -45,9 +51,6 @@ in
     "org.freedesktop.impl.portal.FileChooser" = [ "dfiles" ];
   };
 
-  programs.dux-calendar.enable = true;
-  programs.dux-search.enable = true;
-
   qt.enable = true;
 
   environment.sessionVariables = {
@@ -56,7 +59,7 @@ in
     ELECTRON_OZONE_PLATFORM_HINT = "auto";
   };
 
-  environment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs-unstable; [
     swayimg
     bibata-cursors
     papirus-icon-theme
@@ -68,6 +71,7 @@ in
     enable = true;
     compositor.name = "hyprland";
     configHome = "/home/${username}";
+    package = pkgs-unstable.dux-greeter;
   };
 
   services.power-profiles-daemon.enable = true;
@@ -75,8 +79,8 @@ in
   services.gvfs.enable = true;
 
   hardware.graphics = {
-    package = hyprland-legacyPkgs.mesa;
+    package = pkgs-unstable.mesa;
     enable32Bit = true;
-    package32 = hyprland-legacyPkgs.pkgsi686Linux.mesa;
+    package32 = pkgs-unstable.pkgsi686Linux.mesa;
   };
 }
