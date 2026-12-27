@@ -23,6 +23,7 @@ in
 
   programs.dux-shell = {
     enable = true;
+    package = inputs.dms.packages.${pkgs.stdenv.hostPlatform.system}.default;
     plugins = {
       amdGpuMonitor.enable = true;
     };

@@ -10,18 +10,23 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    nur = {
+      url = "github:nix-community/NUR";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
     hyprland = {
       url = "github:hyprwm/Hyprland/v0.57.2";
     };
 
-    dms-plugin-registry = {
-      url = "github:duxlabs-dev/dux-plugin-registry";
-      inputs.nixpkgs.follows = "nixpkgs";
+    dms = {
+      url = "github:duxlabs-dev/dux-shell/v2.2.1";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
-    nur = {
-      url = "github:nix-community/NUR";
-      inputs.nixpkgs.follows = "nixpkgs";
+    dms-plugin-registry = {
+      url = "github:duxlabs-dev/dux-plugin-registry";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
     mitos = {
