@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5120" height="1440" viewBox="0 0 1280 360">
+<title>Scarlet Summit — Crimson</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1">
+<stop stop-color="#360000"/><stop offset="1" stop-color="#c40904"/>
+</linearGradient>
+<linearGradient id="ridge" x2="0" y2="1">
+<stop stop-color="#580000"/><stop offset="1" stop-color="#760000"/>
+</linearGradient>
+<linearGradient id="valley" x2="0" y2="1">
+<stop stop-color="#300000"/><stop offset="1" stop-color="#480000"/>
+</linearGradient>
+</defs>
+<rect id="Sky" width="1280" height="360" fill="url(#sky)"/>
+<circle id="Sun" cx="868.7" cy="204.3" r="83.8" fill="#f71608"/>
+<path id="Distant-peaks" fill="url(#ridge)" d="M0 255 117 211.5 165 226 230 196.5 271 202.5 364 160 420 180 442 186 525 223 596 205 650 231 677 226 750 262 867 317 1005 238.5 1031 241.5 1103 202.5 1159 224 1167 224.5 1204 235 1238 222 1280 232V360H0Z"/>
+<path id="Middle-ridge" fill="url(#valley)" d="M0 328 340 270 426 237.5 481 246.5 543 232.5 611 263 652 279.5 697 275 754 295 812 306.5 867 327 928 298 956 291 997 274.5 1046 277.5 1120 240.5 1167 252 1280 299V360H0Z"/>
+<path id="Foreground" fill="#160000" d="M0 300 48 282 100 284 166 254.5 288 219 380 255 421 264.5 480 292 528 293.5 583 315.5 640 310 844 342.8 910 324 986 308 1037 287 1083 292.5 1121 275 1154 261 1188 248 1212 240 1280 261V360H0Z"/>
+</svg>
