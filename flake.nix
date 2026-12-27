@@ -48,10 +48,6 @@
       url = "github:mikastiv/raddebugger-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-
-    flectar-mail = {
-      url = "github:mikastiv/flectar-mail-flake";
-    };
   };
 
   outputs =

@@ -85,7 +85,6 @@
     inputs.mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.raddebugger.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.ziginit.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.flectar-mail.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   programs = {
