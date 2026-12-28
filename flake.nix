@@ -97,7 +97,7 @@
           ./modules/qmk.nix
           ./modules/steam.nix
           ./modules/virtualisation.nix
-          ./modules/clamav.nix
+          # ./modules/clamav.nix
         ];
       };
 
