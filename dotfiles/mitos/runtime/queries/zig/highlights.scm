@@ -35,7 +35,6 @@
 [
   (builtin_type)
   "anyframe"
-  "anytype"
 ] @type.builtin
 
 ; Constants
@@ -48,6 +47,10 @@
   "undefined"
 ] @constant.builtin
 
+(field_expression
+  .
+  member: (identifier) @constant)
+
 ; Labels
 (block_label
   (identifier) @label)
@@ -56,44 +59,67 @@
   (identifier) @label)
 
 ; Fields
-(field_identifier) @variable.other.member
+(field_initializer
+  .
+  (identifier) @variable.other.member)
 
 (field_expression
-  (field_identifier) @type
+  (_)
+  member: (identifier) @variable.other.member)
+
+(field_expression
+  (_)
+  member: (identifier) @type
   (#match? @type "^[A-Z_][a-zA-Z0-9_]*"))
 
 (field_expression
-  (field_identifier) @constant
+  (_)
+  member: (identifier) @constant
   (#match? @constant "^[A-Z][A-Z_0-9]+$"))
 
-(dot_expression
-  (field_identifier) @constant)
+[
+  (source_file (container_field name: (identifier) @variable.other.member))
+  (struct_declaration (container_field name: (identifier) @variable.other.member))
+  (union_declaration (container_field name: (identifier) @variable.other.member))
+  (opaque_declaration (container_field name: (identifier) @variable.other.member))
+]
 
 (enum_declaration
   (container_field
     name: (identifier) @constant))
 
+(initializer_list
+  (assignment_expression
+    left: (field_expression
+      .
+      member: (identifier) @variable.other.member)))
+
 ; Functions
 (builtin_identifier) @function.builtin
 
-(suffix_expression
-  head: (identifier) @function.call
-  .
-  arguments: (arguments))
+(call_expression
+  function: (identifier) @function.call)
 
-(suffix_expression
-  (field_expression
-    (field_identifier) @function.method.call)
-  .
-  arguments: (arguments))
+(call_expression
+  function: (field_expression
+    member: (identifier) @function.method.call))
 
 (function_declaration
   name: (identifier) @function.definition)
 
 ; Modules
-(builtin_function
-  (builtin_identifier) @keyword.control.import
-  (#any-of? @keyword.control.import "@import" "@cImport"))
+(variable_declaration
+  (_)
+  (builtin_function
+    (builtin_identifier) @keyword.control.import
+    (#any-of? @keyword.control.import "@import" "@cImport")))
+
+(variable_declaration
+  (_)
+  (field_expression
+    object: (builtin_function
+      (builtin_identifier) @keyword.control.import
+      (#any-of? @keyword.control.import "@import" "@cImport"))))
 
 ; Builtins
 [
@@ -125,6 +151,8 @@
 
 ; todo: keyword.coroutine
 [
+  "async"
+  "await"
   "suspend"
   "nosuspend"
   "resume"
@@ -158,7 +186,10 @@
   "continue"
 ] @keyword.control.repeat
 
-"export" @keyword.control.import
+[
+  "usingnamespace"
+  "export"
+] @keyword.control.import
 
 [
   "defer"
@@ -181,6 +212,14 @@
   "packed"
   "threadlocal"
 ] @keyword.storage.modifier
+
+; bitpack can also be an identifier.
+[
+  (struct_declaration "bitpack" @keyword.storage.modifier)
+  (enum_declaration "bitpack" @keyword.storage.modifier)
+  (union_declaration "bitpack" @keyword.storage.modifier)
+  (opaque_declaration "bitpack" @keyword.storage.modifier)
+]
 
 ; Operator
 [
@@ -213,6 +252,7 @@
   ">="
   "<="
   "<"
+  "&"
   "^"
   "|"
   "<<"
@@ -221,6 +261,7 @@
   "+"
   "++"
   "+%"
+  "-%"
   "+|"
   "-|"
   "*"
@@ -277,10 +318,8 @@
 ; Comments
 (comment) @comment.line
 
-[
-  (container_doc_comment)
-  (doc_comment)
-] @comment.block.documentation
+((comment) @comment.block.documentation
+  (#match? @comment.block.documentation "^//(!|/([^/]|$))"))
 
 (function_declaration
   name: (identifier) @function.declaration

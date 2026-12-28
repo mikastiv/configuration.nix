@@ -1,5 +1,6 @@
 [
   (block)
+  (switch_expression)
   (struct_declaration)
   (enum_declaration)
   (union_declaration)

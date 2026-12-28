@@ -1,6 +1,10 @@
 (function_declaration
   name: (identifier) @name) @definition.function
 
+; `test name { ... }`
+(test_declaration
+  (identifier) @name) @definition.function
+
 ; `test "name" { ... }`
 (test_declaration
   (string
@@ -28,4 +32,4 @@
   (error_set_declaration)) @definition.enum
 
 (container_field
-  name: [(identifier) (field_identifier)] @name) @definition.field
+  name: (identifier) @name) @definition.field

@@ -1,6 +1,8 @@
 ((comment) @injection.content
+  (#not-match? @injection.content "^//(!|/([^/]|$))")
   (#set! injection.language "comment"))
 
-((doc_comment_content) @injection.content
+((comment) @injection.content
+  (#match? @injection.content "^//(!|/([^/]|$))")
   (#set! injection.language "markdown")
   (#set! injection.combined))
