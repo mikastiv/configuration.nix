@@ -1,6 +1,8 @@
-{ ... }:
+{ inputs, ... }:
 
 {
+  imports = [ inputs.flux-pro-display.nixosModules.default ];
+
   services.flux-pro-display = {
     enable = true;
 

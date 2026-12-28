@@ -15,6 +15,7 @@
   home.overwriteBackup = true;
 
   home.file = {
+    ".config/hypr/hyprland.lua".source = dotfiles/hyprland/hyprland.lua;
     ".config/ncdu/config".source = dotfiles/ncdu/config;
     ".config/lazygit/config.yml".source = dotfiles/lazygit/config.yml;
     ".config/mitos/config.toml".source = dotfiles/mitos/config.toml;
