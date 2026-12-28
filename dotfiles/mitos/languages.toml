@@ -9,3 +9,15 @@ language-servers = ["bto-lsp"]
 [language-server.bto-lsp]
 command = "bto-lsp"
 args = ["-i", "zig-out/include"]
+
+[[language]]
+name = "zig"
+scope = "source.zig"
+injection-regex = "zig"
+file-types = ["zig", "zon"]
+roots = ["build.zig"]
+auto-format = true
+comment-tokens = ["//", "///", "//!"]
+language-servers = ["zls"]
+indent = { tab-width = 4, unit = "    " }
+formatter = { command = "zig", args = ["fmt", "--stdin"] }
