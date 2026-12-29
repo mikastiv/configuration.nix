@@ -61,7 +61,6 @@
     dux-gop
     file
     ghidra
-    heroic
     inferno
     krita
     lm_sensors
