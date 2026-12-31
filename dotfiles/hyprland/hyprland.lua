@@ -15,6 +15,7 @@ hl.config({
 		kb_layout = "",
 		numlock_by_default = true,
 		follow_mouse = 0,
+		-- dms/input.lua is required later and wins per key
 	},
 	decoration = {
 		active_opacity = 1.0,

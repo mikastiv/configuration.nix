@@ -9,7 +9,7 @@
 }:
 
 {
-  home.username = "${username}";
+  home.username = username;
   home.homeDirectory = "/home/${username}";
   home.backupFileExtension = "backup";
   home.overwriteBackup = true;
@@ -34,7 +34,6 @@
     };
   };
 
-  home.sessionPath = [ ];
   home.sessionVariables = {
     EDITOR = "ms";
     NIXOS_OZONE_WL = "1";
@@ -92,7 +91,6 @@
     fastfetch.enable = true;
     jq.enable = true;
     lazygit.enable = true;
-    man.enable = true;
     ripgrep.enable = true;
 
     btop = {
@@ -140,8 +138,10 @@
 
     eza = {
       enable = true;
-      icons = "auto";
       git = true;
+      colors = "auto";
+      icons = "auto";
+      enableZshIntegration = true;
     };
 
     ghostty = {
@@ -171,7 +171,6 @@
       autosuggestion.enable = true;
       defaultKeymap = "emacs";
       shellAliases = {
-        ls = "eza";
         cat = "bat";
         nix-rebuild = "sudo nixos-rebuild switch --flake /home/${username}/.flake#${host}";
       };
@@ -248,49 +247,33 @@
     git = {
       enable = true;
       lfs.enable = true;
+      ignores = [ "*.swp" ];
       signing = {
         format = "ssh";
         key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDcstB52WoNWkQvMLo1zGapsZRJIsTZrEqcg8265KsO/";
         signByDefault = true;
         signer = "/run/current-system/sw/bin/op-ssh-sign";
       };
-      ignores = [ "*.swp" ];
       settings = {
-        user = {
-          email = "mikastiv@outlook.com";
-          name = "mikastiv";
-        };
+        user.email = "mikastiv@outlook.com";
+        user.name = "mikastiv";
         init.defaultBranch = "main";
         branch.sort = "-committerdate";
         tag.sort = "-taggerdate";
         blame.date = "relative";
-        log = {
-          abbrevCommit = true;
-          graphColors = "blue,yellow,cyan,magenta,green,red";
-        };
-        pull = {
-          rebase = true;
-          default = "current";
-        };
+        pull.rebase = true;
         push = {
           autoSetupRemote = true;
-          default = "current";
           followTags = true;
         };
         rebase = {
           autoStash = true;
           missingCommitsCheck = "warn";
         };
-        rerere.enable = true;
-        core = {
-          compression = 9;
-          whitespace = "trailing-space,space-before-tab";
-          preloadindex = true;
-        };
+        rerere.enabled = true;
         "url \"git@github.com:\"".insteadOf = "gh:";
         "url \"git@codeberg.org:\"".insteadOf = "cb:";
         status = {
-          branch = true;
           showStash = true;
           showUntrackedFiles = "all";
         };
