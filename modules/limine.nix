@@ -23,4 +23,8 @@
     efi.canTouchEfiVariables = true;
     timeout = 15;
   };
+
+  environment.systemPackages = with pkgs; [
+    sbctl
+  ];
 }

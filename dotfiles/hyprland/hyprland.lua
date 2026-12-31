@@ -15,20 +15,8 @@ hl.config({
 		kb_layout = "",
 		numlock_by_default = true,
 		follow_mouse = 0,
-		-- dms/input.lua is required later and wins per key
-		touchpad = {
-			tap_to_click = true,
-			natural_scroll = true,
-		},
-	},
-	general = {
-		gaps_in = 5,
-		gaps_out = 5,
-		border_size = 2,
-		layout = "dwindle",
 	},
 	decoration = {
-		rounding = 12,
 		active_opacity = 1.0,
 		inactive_opacity = 1.0,
 		shadow = {
@@ -42,9 +30,6 @@ hl.config({
 	misc = {
 		disable_hyprland_logo = true,
 		disable_splash_rendering = true,
-	},
-	dwindle = {
-		preserve_split = true,
 	},
 	master = {
 		mfact = 0.5,
@@ -78,8 +63,6 @@ hl.window_rule({
 	float = true,
 })
 hl.window_rule({ match = { class = "^(zoom)$" }, float = true })
-hl.layer_rule({ match = { namespace = "^(quickshell)$" }, no_anim = true })
-hl.layer_rule({ match = { namespace = "^dms:.*" }, no_anim = true })
 
 require("dms.colors")
 require("dms.outputs")

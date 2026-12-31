@@ -1,5 +1,4 @@
 theme = "dankcolors"
-# bold-color = bright
 
 shell-integration-features = "no-cursor, ssh-env, ssh-terminfo"
 

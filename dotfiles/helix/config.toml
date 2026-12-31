@@ -9,7 +9,7 @@ end-of-line-diagnostics = "hint"
 indent-heuristic = "simple"
 popup-border = "all"
 trim-trailing-whitespace = true
-rulers = [ 100 ]
+rulers = [ 111 ]
 scrolloff = 8
 
 [editor.auto-pairs]

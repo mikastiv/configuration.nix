@@ -94,12 +94,7 @@
       "wheel"
       "input"
     ];
-    packages = [ ];
   };
-
-  environment.systemPackages = with pkgs; [
-    sbctl
-  ];
 
   # Use zsh
   programs.zsh.enable = true;
