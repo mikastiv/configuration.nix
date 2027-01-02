@@ -32,6 +32,49 @@
       source = inputs.zig-completions;
       recursive = true;
     };
+    ".config/mozilla/firefox/default/chrome" = {
+      source = pkgs.fetchzip {
+        url = "https://github.com/edelvarden/material-fox-updated/releases/download/v2.0.0/chrome.zip";
+        hash = "sha256-zTFiDSSnHoEM5X0vJjaguue5e2SqbXKcmclMoar+C5Q=";
+        postFetch = ''
+          rm "$out/theme-material-blue.css";
+        '';
+      };
+      recursive = true;
+    };
+    ".config/mozilla/firefox/default/chrome/theme-material-blue.css".source =
+      config.lib.file.mkOutOfStoreSymlink "${config.xdg.configHome}/dms/firefox.css";
+    ".config/mozilla/firefox/default/chrome/custom.css".text = ''
+      /* Tab text */
+      .tabbrowser-tab .tab-label {
+        font-size: 15px !important;
+      }
+
+      /* Tab height */
+      :root, body {
+        --tab-min-height: 40px !important;
+      }
+
+      /* Address bar text */
+      #urlbar-input, #searchbar {
+        font-size: 16px !important;
+      }
+
+      /* Bookmarks bar separators */
+      #PlacesToolbarItems toolbarseparator {
+        appearance: none !important;
+        border: none !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        width: 1px !important;
+        min-width: 1px !important;
+        max-width: 1px !important;
+        height: 20px !important;
+        margin: auto 8px !important;
+        background: var(--md-text-secondary) !important;
+        opacity: 0.6 !important;
+      }
+    '';
   };
 
   home.sessionVariables = {
@@ -221,6 +264,11 @@
           "signon.management.page.enabled" = false;
 
           "widget.use-xdg-desktop-portal.file-picker" = 1;
+
+          # material fox
+          "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
+          "svg.context-properties.content.enabled" = true;
+          "userChrome.theme-material" = true;
         };
 
         search = {
