@@ -112,11 +112,6 @@
       package = pkgs-unstable.codex;
     };
 
-    discord = {
-      enable = true;
-      package = pkgs-unstable.discord;
-    };
-
     starship = {
       enable = true;
       enableZshIntegration = true;
@@ -127,6 +122,11 @@
       enableZshIntegration = true;
       enableGitIntegration = true;
       nix-direnv.enable = true;
+    };
+
+    vesktop = {
+      enable = true;
+      package = pkgs-unstable.vesktop;
     };
 
     nh = {

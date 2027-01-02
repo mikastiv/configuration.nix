@@ -42,7 +42,19 @@
 
   xdg.mime.defaultApplications = {
     "inode/directory" = [ "dev.duxlabs.files.desktop" ];
+    "image/avif" = [ "swayimg.desktop" ];
+    "image/bmp" = [ "swayimg.desktop" ];
+    "image/gif" = [ "swayimg.desktop" ];
+    "image/heif" = [ "swayimg.desktop" ];
+    "image/jpeg" = [ "swayimg.desktop" ];
+    "image/jxl" = [ "swayimg.desktop" ];
+    "image/png" = [ "swayimg.desktop" ];
+    "image/svg+xml" = [ "swayimg.desktop" ];
+    "image/tiff" = [ "swayimg.desktop" ];
+    "image/webp" = [ "swayimg.desktop" ];
+    "image/qoi" = [ "swayimg.desktop" ];
   };
+
   xdg.portal.config.hyprland = {
     default = [
       "hyprland"
