@@ -74,6 +74,20 @@
         background: var(--md-text-secondary) !important;
         opacity: 0.6 !important;
       }
+
+      /* Active tab */
+      .tabbrowser-tab[selected] .tab-background {
+        background: color-mix(
+          in srgb,
+          var(--md-text-secondary) 15%,
+          var(--md-background-color-100)
+        ) !important;
+      }
+
+      .tabbrowser-tab[selected] .tab-label {
+        color: var(--md-text-secondary) !important;
+        font-weight: 600 !important;
+      }
     '';
   };
 
